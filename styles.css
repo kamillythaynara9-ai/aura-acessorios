@@ -258,3 +258,14 @@ body {
   line-height: 1;
 }
 .contato .sociais { margin-top: 0; }
+
+/* ===== Modo escuro automático (segue o aparelho) ===== */
+:root { color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --verde-escuro: #002A1A; }
+  .vitrine { background: #0B3A27; color: #EAF5EF; box-shadow: 0 10px 30px rgba(0, 0, 0, .45); }
+  .vitrine__titulo { color: #F6C08F; }
+  .vitrine__sub { color: #A9C9B8; }
+  .peca { background: #0F4A33; border-color: #1C5E44; }
+  .peca__preco { color: #FF9F5A; }
+}
